@@ -1,0 +1,7 @@
+data:
+  dataset: celebdf
+  clip_stride: 6
+evaluation:
+  output_dir: test_outputs/celebdf
+training:
+  output_dir: checkpoints/celebdf

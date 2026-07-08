@@ -1,0 +1,7 @@
+data:
+  dataset: deeperforensics
+  clip_stride: 6
+evaluation:
+  output_dir: test_outputs/deeperforensics
+training:
+  output_dir: checkpoints/deeperforensics

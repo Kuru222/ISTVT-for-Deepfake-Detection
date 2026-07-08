@@ -1,0 +1,77 @@
+seed: 1337
+deterministic: true
+
+model:
+  frames: 6
+  image_size: 300
+  input_channels: 3
+  feature_dim: 728
+  feature_map_size: 19
+  patch_size: 1
+  depth: 12
+  heads: 8
+  mlp_ratio: 4
+  dropout: 0.0
+  embedding_dropout: 0.0
+  store_attention: true
+
+data:
+  dataset: faceforensics
+  data_root:
+  manifest:
+  train_manifest:
+  val_manifest:
+  test_manifest:
+  cache_dir:
+  val_ratio: 0.1
+  clip_stride: 6
+  detect_faces: true
+  max_clips_per_video:
+  augmentation:
+    enabled: false
+    horizontal_flip_prob: 0.5
+    brightness: 0.08
+    contrast: 0.08
+    saturation: 0.04
+
+training:
+  output_dir: checkpoints/default
+  epochs: 100
+  batch_size: 4
+  num_workers:
+  learning_rate: 0.0005
+  momentum: 0.9
+  weight_decay: 0.0
+  warmup_epochs: 5
+  accumulation_steps: 1
+  grad_clip_norm: 1.0
+  amp: true
+  data_parallel: true
+  early_stopping_patience: 0
+  monitor: accuracy
+  monitor_mode: max
+
+logging:
+  tensorboard: true
+  wandb: false
+  wandb_project: istvt
+  wandb_run_name:
+
+evaluation:
+  output_dir: test_outputs/default
+  batch_size: 4
+  num_workers:
+  clip_stride: 6
+  amp: true
+  threshold: 0.5
+
+inference:
+  max_clips: 10
+  clip_stride: 6
+  threshold: 0.5
+
+visualization:
+  output_dir: visualization_outputs
+  start_frame: 0
+  fps: 4.0
+  alpha: 0.45

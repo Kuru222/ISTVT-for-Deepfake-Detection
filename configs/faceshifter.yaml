@@ -1,0 +1,7 @@
+data:
+  dataset: faceshifter
+  clip_stride: 6
+evaluation:
+  output_dir: test_outputs/faceshifter
+training:
+  output_dir: checkpoints/faceshifter

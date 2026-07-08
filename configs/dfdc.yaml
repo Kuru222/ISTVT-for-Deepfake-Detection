@@ -1,0 +1,7 @@
+data:
+  dataset: dfdc
+  clip_stride: 6
+evaluation:
+  output_dir: test_outputs/dfdc
+training:
+  output_dir: checkpoints/dfdc

@@ -1,0 +1,7 @@
+data:
+  dataset: faceforensics
+  clip_stride: 6
+evaluation:
+  output_dir: test_outputs/faceforensics
+training:
+  output_dir: checkpoints/faceforensics
